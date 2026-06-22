@@ -15,7 +15,7 @@
     "eslint-config-pretty-standard": "^2.0.1",
     "eslint-plugin-import": "^2.16.0",
     "express": "^4.17.1",
-    "http-proxy-middleware": "0.17.4",
+    "http-proxy-middleware": "3.0.7",
     "mocha": "^7.2.0",
     "nyc": "^15.1.0",
     "offline-github-changelog": "^1.7.0",
